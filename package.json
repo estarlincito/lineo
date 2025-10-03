@@ -1,7 +1,7 @@
 {
   "name": "lineo",
   "type": "module",
-  "version": "0.0.6",
+  "version": "0.0.7",
   "description": "A utility for building and writing text files line by line.",
   "types": "./dist/index.d.ts",
   "main": "./dist/index.js",
@@ -53,11 +53,11 @@
   "dependencies": {
     "dirplus": "^0.0.3",
     "errfy": "^0.0.1",
-    "lumilog": "^0.0.2"
+    "lumilog": "^0.0.2",
+    "doglob": "^0.0.2"
   },
   "devDependencies": {
     "@types/node": "^24.3.1",
-    "doglob": "^0.0.2",
     "eslint": "^9.35.0",
     "typescript": "^5.9.2",
     "ulint": "^0.0.4",

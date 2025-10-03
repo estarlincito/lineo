@@ -11,6 +11,9 @@ importers:
       dirplus:
         specifier: ^0.0.3
         version: 0.0.3
+      doglob:
+        specifier: ^0.0.2
+        version: 0.0.2
       errfy:
         specifier: ^0.0.1
         version: 0.0.1
@@ -21,9 +24,6 @@ importers:
       '@types/node':
         specifier: ^24.3.1
         version: 24.3.1
-      doglob:
-        specifier: ^0.0.2
-        version: 0.0.2
       eslint:
         specifier: ^9.35.0
         version: 9.35.0
